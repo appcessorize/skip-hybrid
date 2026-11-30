@@ -1,0 +1,64 @@
+name: Skip
+options:
+  bundleIdPrefix: com.expomang
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+
+packages:
+  TranscriptionBenchKit:
+    path: .
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 13.2.0
+
+targets:
+  Skip:
+    type: application
+    platform: iOS
+    sources:
+      - path: App/Sources
+      # XcodeGen has no target-level `resources:` key — non-code files must be
+      # listed as sources with an explicit resources build phase.
+      - path: App/Resources
+        buildPhase: resources
+        excludes: [AppIcon.icon/**]
+      # Icon Composer file: must be ONE file reference, not a folder of PNGs.
+      - path: App/Resources/AppIcon.icon
+        type: file
+        buildPhase: resources
+    dependencies:
+      - package: TranscriptionBenchKit
+        product: TranscriptionBenchKit
+      - package: TranscriptionBenchKit
+        product: AdDetectionKit
+      - package: TranscriptionBenchKit
+        product: PodcastDirectoryKit
+      - package: Firebase
+        product: FirebaseCore
+      - package: Firebase
+        product: FirebaseAILogic
+      - package: Firebase
+        product: FirebaseAppCheck
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Skip
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSSpeechRecognitionUsageDescription: Skip transcribes episodes on your iPhone to find the ads. The audio never leaves your device.
+    settings:
+      base:
+        PRODUCT_NAME: Skip
+        PRODUCT_BUNDLE_IDENTIFIER: com.expomang.SkipPodcasts
+        DEVELOPMENT_TEAM: 984MA3M975
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ENABLE_USER_SCRIPT_SANDBOXING: NO

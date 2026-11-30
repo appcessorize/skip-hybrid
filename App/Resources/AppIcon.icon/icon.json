@@ -1,0 +1,58 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-gray:1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "fill" : "none",
+          "glass" : true,
+          "image-name" : "skipiconnobg.png",
+          "name" : "skipiconnobg",
+          "position" : {
+            "scale" : 1.39,
+            "translation-in-points" : [
+              -54.48484760690732,
+              322.4515625
+            ]
+          }
+        },
+        {
+          "glass" : false,
+          "image-name" : "skip-ads-transparent-1024-broken-slash.png",
+          "name" : "skip-ads-transparent-1024-broken-slash",
+          "position" : {
+            "scale" : 0.9,
+            "translation-in-points" : [
+              -1.34375,
+              -80.0859375
+            ]
+          }
+        }
+      ],
+      "position" : {
+        "scale" : 1,
+        "translation-in-points" : [
+          0.3359375,
+          15.359375
+        ]
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

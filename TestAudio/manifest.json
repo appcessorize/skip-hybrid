@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-20T15:11:06",
+  "purpose": "Benchmark fixtures. Originals are evidence and must never be modified in place; any conversion produces a derived asset recorded via DerivedAudioIdentity.",
+  "licence": "Downloaded from public podcast RSS enclosures for local, on-device benchmarking only. Not redistributed. Not committed to git.",
+  "files": [
+    {
+      "originalFilename": "fixture-20s.mp3",
+      "contentHash": "dd51b4f87a88d6641c8711bd7219180f3ff482ade1b77812422636353600a271",
+      "durationSeconds": 20.01,
+      "fileSizeBytes": 320619,
+      "sourceFormat": "mp3",
+      "sampleRate": 44100,
+      "channelCount": 2,
+      "show": "Dev fixture",
+      "publisher": "derived from upfirst-npr.mp3",
+      "episode": "20s clip from t=90s",
+      "whyThisOne": "Small enough to run on every build. Use this, not a full episode, for cheap tests."
+    },
+    {
+      "originalFilename": "upfirst-npr.mp3",
+      "contentHash": "c83646e7c14be4fe3410f3a5da8fbf3f3c8311ed7bf832f3af77e6deb240bf0d",
+      "durationSeconds": 938.24,
+      "fileSizeBytes": 15011874,
+      "sourceFormat": "mp3",
+      "sampleRate": 44100,
+      "channelCount": 2,
+      "show": "Up First from NPR",
+      "publisher": "NPR",
+      "episode": "Trump Bans Media from White House, Europe on High Alert, College Sports Bill",
+      "whyThisOne": "News. Short. Sponsor read at top plus mid-roll. Clear studio speech, multiple hosts."
+    },
+    {
+      "originalFilename": "crimejunkie.mp3",
+      "contentHash": "c85b731e3e6074c484b214b04a8becacb4d65bba5c53559a4394adcadcf48896",
+      "durationSeconds": 3007.948,
+      "fileSizeBytes": 48127198,
+      "sourceFormat": "mp3",
+      "sampleRate": 44100,
+      "channelCount": 2,
+      "show": "Crime Junkie",
+      "publisher": "Audiochuck",
+      "episode": "MYSTERIOUS DEATH OF: Lakesha Thompson",
+      "whyThisOne": "Heaviest ad load of the three. Two-host conversational, overlapping speech."
+    },
+    {
+      "originalFilename": "the-daily.mp3",
+      "contentHash": "7c3daf543542eebbf6c11a42ca839342bedbfde69622bfa789e51ea83c42f711",
+      "durationSeconds": 3645.858,
+      "fileSizeBytes": 62537862,
+      "sourceFormat": "mp3",
+      "sampleRate": 44100,
+      "channelCount": 2,
+      "show": "The Daily",
+      "publisher": "The New York Times",
+      "episode": "Aaron Sorkin Goes Off Script",
+      "whyThisOne": "One hour \u2014 the drift test. Whether segment timing stays accurate at minute 55 is the open question for Whisper."
+    }
+  ]
+}

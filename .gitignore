@@ -1,0 +1,29 @@
+.build/
+.swiftpm/
+*.xcuserdatad/
+
+# Test audio: downloaded from public RSS for local benchmarking only.
+# Not ours to redistribute, and too large for git. manifest.json IS tracked —
+# it records the content hashes so a run stays identifiable without the audio.
+TestAudio/*.mp3
+TestAudio/*.m4a
+TestAudio/*.wav
+
+# Bundled models are large and fetched manually. ModelManifest declares
+# expected hashes; there is no download path in this project by design.
+Resources/Models/
+resources/models/
+
+# Secrets — never commit. Keys are read from here at runtime on macOS only.
+.env.local
+.env
+*.key
+App/Sources/Generated/Secrets.swift
+
+# Build output and package checkouts
+build/
+.spm/
+benchout/
+
+# Firebase config for your own project (see README, "Build it yourself").
+App/Resources/GoogleService-Info.plist

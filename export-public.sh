@@ -6,7 +6,7 @@ set -e
 cd "$(dirname "$0")"
 DEST="${1:-$HOME/Desktop/skip-hybrid-public}"
 mkdir -p "$DEST"
-rsync -a --delete --delete-excluded --filter='P .git/' --exclude .git --exclude DEVPOST.md \
+rsync -a --delete --exclude .git --exclude DEVPOST.md --exclude devpost \
   --exclude build --exclude .spm --exclude .build --exclude .swiftpm --exclude benchout \
   --exclude '.env' --exclude '.env.local' --exclude '*.key' \
   --exclude 'App/Sources/Generated/Secrets.swift' \
